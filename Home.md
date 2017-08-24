@@ -2,7 +2,7 @@
 
 # Aim
 
-* We are going to create a device that communicates with Twitter and lights up when the #GHC17 hashtag is mentioned.
+* We are going to create a device that communicates with Twitter and lights up when the #GHC17 hashtag is mentioned. Most of the code is written for you, simply follow the steps to get your device working!
 
 # Parts List
 
@@ -13,7 +13,7 @@
 
 # Architecture
 
-
+![Architecture diagram of hashtag-bracelet](http://imgur.com/ibByb5J.png)
 
 # Ready?
 
