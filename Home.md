@@ -6,7 +6,7 @@
 
 # Parts List
 
-* An [Adafruit Huzzah ESP8266 microcontroller](https://www.adafruit.com/product/1501) (with WiFi Support)
+* An [Adafruit Huzzah ESP8266 microcontroller](https://www.adafruit.com/product/1501) with WiFi Support (we will refer to this as Huzzah in the following sections)
 * 470 Ω resistor and 1000 μF capacitor to regulate current to the microcontroller
 * A [neopixel LED](https://www.adafruit.com/product/1558) that lights up when #GHC17 hashtag gets mentioned
 * A switch to turn the circuit on and off.
