@@ -15,6 +15,10 @@
 
 ![Architecture diagram of hashtag-bracelet](http://imgur.com/ibByb5J.png)
 
+# Building the Circuit
+
+[Building Circuit Timelapse](https://drive.google.com/open?id=0B8IpC0YK6RdvdUJWSjZtY09tMjQ)
+
 # Ready?
 
 Proceed to [Setup!](https://github.com/sreejagpt/hashtag-bracelet/wiki/1.-Setup)
