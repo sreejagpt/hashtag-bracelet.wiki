@@ -17,7 +17,7 @@
 
 # Building the Circuit
 
-[Building Circuit Timelapse](https://drive.google.com/open?id=0B8IpC0YK6RdvdUJWSjZtY09tMjQ)
+[![Building Circuit Timelapse](https://drive.google.com/open?id=0B8IpC0YK6RdvdUJWSjZtY09tMjQ)](https://drive.google.com/open?id=0B8IpC0YK6RdvdUJWSjZtY09tMjQ)
 
 # Ready?
 
