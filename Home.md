@@ -17,7 +17,7 @@
 
 # Circuit
 
-![Circuit](https://github.com/sreejagpt/hashtag-bracelet/master/blob/images/breadboard.png)
+![Circuit](https://github.com/sreejagpt/hashtag-bracelet/blob/master/images/breadboard.png)
 
 # Building the Circuit
 
