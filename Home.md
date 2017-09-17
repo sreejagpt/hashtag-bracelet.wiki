@@ -1,14 +1,14 @@
 # Breaking Stereotypes with Wearable Technology: A Workshop
 
+# Aim
+
+* We are going to create a device that communicates with Twitter and lights up when the #GHC17 hashtag is mentioned. You will be provided with a simple bracelet and some skeleton code. Most of the code is written for you, simply follow the steps to get your device working!
+
 # What do you need?
 
 * A laptop
 * A twitter account (Make sure you make your twitter account public for this workshop. See [here](http://www.wikihow.com/Make-Your-Twitter-Account-Private) for how to make your twitter account public)
 * Pair up!
-
-# Aim
-
-* We are going to create a device that communicates with Twitter and lights up when the #GHC17 hashtag is mentioned. You will be provided with a simple bracelet and some skeleton code. Most of the code is written for you, simply follow the steps to get your device working!
 
 # Parts List
 
