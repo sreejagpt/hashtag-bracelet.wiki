@@ -7,6 +7,7 @@
 # What do you need?
 
 * A laptop
+* Copy installation files from the USB (Pick the folder corresponding to your operating system)
 * A twitter account (Make sure you make your twitter account public for this workshop. See [here](http://www.wikihow.com/Make-Your-Twitter-Account-Private) for how to make your twitter account public)
 * Pair up!
 
