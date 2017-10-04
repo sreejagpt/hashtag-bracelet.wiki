@@ -1,1 +1,0 @@
-* [Adafruit Feather Huzzah ESP8266](https://www.adafruit.com/product/2821)
