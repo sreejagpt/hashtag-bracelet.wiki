@@ -2,7 +2,7 @@
 
 # Aim
 
-* We are going to create a device that communicates with Twitter and lights up when the #GHC17 hashtag is mentioned. You will be provided with a simple bracelet and some skeleton code. Most of the code is written for you, simply follow the steps to get your device working!
+* We are going to create a device that communicates with Twitter and lights up when the **#GHC17** hashtag is mentioned. You will be provided with a simple bracelet and some skeleton code. Most of the code is written for you, simply follow the steps to get your device working!
 
 # What do you need?
 
